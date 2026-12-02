@@ -1,0 +1,13 @@
+# Every push to main rebuilds pimavn.com with this exact commit's snapshot (ADR 0008).
+name: Rebuild pimavn.com
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run pages.yml -R pima-academy/summer-camp-landingpage -f data_sha="$GITHUB_SHA"
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
