@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:59:28+07:00",
+  "generatedAt": "2026-12-04T23:29:28+07:00",
   "sources": [
     {
       "id": "ctsv-hcmiu",
@@ -16,6 +16,11 @@
       "id": "ctsv-hcmut",
       "name": "Phòng Công tác Sinh viên, Trường ĐH Bách khoa, ĐHQG-HCM",
       "url": "https://hcmut.edu.vn"
+    },
+    {
+      "id": "ctsv-hust",
+      "name": "Ban Công tác Sinh viên, ĐH Bách khoa Hà Nội",
+      "url": "https://ctsv.hust.edu.vn"
     },
     {
       "id": "forum-uit",
@@ -188,6 +193,31 @@
       ]
     },
     {
+      "id": "gan-ket-que-huong-hoc-ky-i-2026-2027",
+      "title": "Học bổng Gắn kết Quê hương học kỳ I năm học 2026-2027",
+      "listings": [
+        {
+          "source": "ctsv-hust",
+          "deadline": "2027-01-15",
+          "amount": "5 triệu đồng/đồ án, khóa luận tốt nghiệp",
+          "eligibility": "Sinh viên hoặc nhóm sinh viên làm đồ án/khóa luận tốt nghiệp học kỳ 2026.1 với đề tài ứng dụng tại cơ quan/doanh nghiệp ở quê hương; CPA từ 2.5. Không xét sinh viên bị kỷ luật từ mức khiển trách, sinh viên chương trình do trường nước ngoài cấp văn bằng duy nhất.",
+          "schools": [
+            "Đại học Bách khoa Hà Nội"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Gắn kết Quê hương học kỳ I năm học 2026-2027 cho sinh viên tốt nghiệp học kỳ 2026.1",
+          "url": "https://ctsv.hust.edu.vn/hoc-bong/270/chi-tiet",
+          "source": "ctsv-hust",
+          "publishedAt": "2026-12-01"
+        }
+      ]
+    },
+    {
       "id": "pacific-links-foundation-nu-sinh-vien-stem-2026-2027",
       "title": "Học bổng Pacific Links Foundation dành cho nữ sinh viên khối ngành STEM năm học 2026–2027",
       "provider": "Pacific Links Foundation",
@@ -250,6 +280,29 @@
           "url": "https://hcmut.edu.vn/news/item/25524",
           "source": "ctsv-hcmut",
           "publishedAt": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "ptsc-ki-2026-1",
+      "title": "Học bổng PTSC kì 2026.1",
+      "provider": "Tổng công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam",
+      "listings": [
+        {
+          "source": "ctsv-hust",
+          "deadline": "2026-12-03",
+          "amount": "15.000.000đ/suất",
+          "eligibility": "Sinh viên năm thứ 3 hoặc thứ 4 các ngành phù hợp với PTSC; học lực từ trung bình khá, tiếng Anh từ khá (B1 hoặc tương đương); sẵn sàng thực tập tại PTSC (Vũng Tàu, Thanh Hóa) và đi làm xa sau khi tốt nghiệp.",
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng của Tổng công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam PTSC kì 2026.1",
+          "url": "https://ctsv.hust.edu.vn/hoc-bong/268/chi-tiet",
+          "source": "ctsv-hust",
+          "publishedAt": "2026-11-26"
         }
       ]
     },
@@ -424,6 +477,32 @@
           "url": "https://ctsv.hcmus.edu.vn/news/thong-bao-chuong-trinh-hoc-bong-dong-hanh-ky-49-nam-hoc-2026-2027",
           "source": "ctsv-hcmus",
           "publishedAt": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "toshiba-viet-nam-2026",
+      "title": "Học bổng Toshiba Việt Nam 2026",
+      "provider": "Toshiba Việt Nam",
+      "listings": [
+        {
+          "source": "ctsv-hust",
+          "deadline": "2026-11-26",
+          "amount": "10.000.000 VNĐ/sinh viên",
+          "eligibility": "Sinh viên năm thứ 2 hoặc thứ 3 ngành phần mềm, máy tính, thông tin, truyền thông, điện, điện tử, cơ khí, toán học, tin học; CPA từ 3.0 (hoàn cảnh khó khăn: từ 2.8), rèn luyện kì 2024.2 từ 65. Không đang nhận hoặc xin học bổng doanh nghiệp khác.",
+          "schools": [
+            "Đại học Bách khoa Hà Nội"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Toshiba Việt Nam năm 2026",
+          "url": "https://ctsv.hust.edu.vn/hoc-bong/267/chi-tiet",
+          "source": "ctsv-hust",
+          "publishedAt": "2026-11-12"
         }
       ]
     },
