@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:29:28+07:00",
+  "generatedAt": "2026-12-04T23:44:42+07:00",
   "sources": [
     {
       "id": "ctsv-hcmiu",
@@ -160,7 +160,7 @@
         {
           "source": "ctsv-hcmut",
           "deadline": "2026-12-04",
-          "amount": "10 triệu đồng tiền mặt/suất cùng nhiều hiện vật",
+          "amount": "10.000.000 đồng/suất cùng nhiều hiện vật",
           "eligibility": "Tân thủ khoa và sinh viên đạt thứ hạng cao đầu vào năm học 2026 – 2027 các trường đại học, học viện trong cả nước, có hoàn cảnh khó khăn.",
           "level": "undergraduate"
         },
@@ -199,7 +199,7 @@
         {
           "source": "ctsv-hust",
           "deadline": "2027-01-15",
-          "amount": "5 triệu đồng/đồ án, khóa luận tốt nghiệp",
+          "amount": "5.000.000 đồng/đồ án, khóa luận tốt nghiệp",
           "eligibility": "Sinh viên hoặc nhóm sinh viên làm đồ án/khóa luận tốt nghiệp học kỳ 2026.1 với đề tài ứng dụng tại cơ quan/doanh nghiệp ở quê hương; CPA từ 2.5. Không xét sinh viên bị kỷ luật từ mức khiển trách, sinh viên chương trình do trường nước ngoài cấp văn bằng duy nhất.",
           "schools": [
             "Đại học Bách khoa Hà Nội"
@@ -225,7 +225,7 @@
         {
           "source": "forum-uit",
           "deadline": "2026-12-05",
-          "amount": "Tối đa 20 triệu/năm học; máy tính xách tay (nếu đáp ứng yêu cầu của chương trình)",
+          "amount": "Tối đa 20.000.000 đồng/năm học; máy tính xách tay (nếu đáp ứng yêu cầu của chương trình)",
           "eligibility": "Nữ sinh viên ngành STEM đang học tại UIT, hoặc đến từ khu vực ĐBSCL và Nam bộ đang học tại các trường thuộc hệ thống ĐHQG-HCM, Trường ĐH Y Dược TpHCM, có hoàn cảnh kinh tế khó khăn.",
           "level": "undergraduate"
         },
@@ -291,7 +291,7 @@
         {
           "source": "ctsv-hust",
           "deadline": "2026-12-03",
-          "amount": "15.000.000đ/suất",
+          "amount": "15.000.000 đồng/suất",
           "eligibility": "Sinh viên năm thứ 3 hoặc thứ 4 các ngành phù hợp với PTSC; học lực từ trung bình khá, tiếng Anh từ khá (B1 hoặc tương đương); sẵn sàng thực tập tại PTSC (Vũng Tàu, Thanh Hóa) và đi làm xa sau khi tốt nghiệp.",
           "level": "undergraduate"
         }
@@ -313,7 +313,7 @@
         {
           "source": "ctsv-hcmus",
           "deadline": "2026-12-11",
-          "amount": "18.200.000đ/suất",
+          "amount": "18.200.000 đồng/suất",
           "eligibility": "Sinh viên năm cuối hệ đại học chính quy khóa 2023 có hoàn cảnh kinh tế khó khăn, đạt từ 7.0 trở lên trong năm học 2025-2026. Không thuộc đối tượng được miễn học phí; không nhận học bổng, trợ cấp khác có tổng giá trị từ 70% tổng học phí của năm học gần nhất.",
           "schools": [
             "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
@@ -339,21 +339,21 @@
         {
           "source": "forum-uit",
           "deadline": "2026-11-23",
-          "amount": "15,000,000 VND/suất",
+          "amount": "15.000.000 đồng/suất",
           "eligibility": "Sinh viên 2 năm cuối, hệ đại học chính quy văn bằng 1, niên khóa 2026 – 2027; điểm trung bình tích lũy từ 7.0/10 hoặc 3.0/4.0 trở lên; định hướng nghề nghiệp rõ ràng, giao tiếp tốt bằng tiếng Anh; sinh viên các trường thuộc danh sách của chương trình.",
           "level": "undergraduate"
         },
         {
           "source": "ctsv-hcmus",
           "deadline": "2026-11-23",
-          "amount": "15.000.000 VNĐ",
+          "amount": "15.000.000 đồng",
           "eligibility": "Sinh viên đang học năm cuối và cận cuối, có điểm trung bình tích lũy từ 7.0/10 hoặc 3.0/4.0 trở lên, định hướng nghề nghiệp rõ ràng và khả năng giao tiếp tiếng Anh tốt.",
           "level": "undergraduate"
         },
         {
           "source": "ctsv-hcmiu",
           "deadline": "2026-11-23",
-          "amount": "15,000,000 VND/suất",
+          "amount": "15.000.000 đồng/suất",
           "eligibility": "Sinh viên 2 năm cuối, hệ đại học chính quy văn bằng 1, niên khóa 2026 – 2027; điểm trung bình tích lũy từ 7.0 (thang điểm 10) hoặc 3.0 (thang điểm 4.0) trở lên; định hướng nghề nghiệp rõ ràng, giao tiếp tốt bằng tiếng Anh.",
           "schools": [
             "Đại học Quốc tế Miền đông",
@@ -413,7 +413,7 @@
         {
           "source": "forum-uit",
           "deadline": "2027-02-14",
-          "amount": "$2,000 USD/suất hoặc $500 USD/suất",
+          "amount": "2.000 USD/suất hoặc 500 USD/suất",
           "eligibility": "Sinh viên Việt Nam ngành kỹ thuật có thành tích xuất sắc, quan tâm đến lĩnh vực bán dẫn.",
           "level": "undergraduate"
         }
@@ -462,7 +462,7 @@
         {
           "source": "ctsv-hcmus",
           "deadline": "2026-12-04",
-          "amount": "10.000.000 VND",
+          "amount": "10.000.000 đồng",
           "eligibility": "Sinh viên năm thứ nhất và thứ hai có hoàn cảnh gia đình khó khăn, học lực từ khá trở lên, có tư cách đạo đức tốt.",
           "schools": [
             "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
@@ -488,7 +488,7 @@
         {
           "source": "ctsv-hust",
           "deadline": "2026-11-26",
-          "amount": "10.000.000 VNĐ/sinh viên",
+          "amount": "10.000.000 đồng/sinh viên",
           "eligibility": "Sinh viên năm thứ 2 hoặc thứ 3 ngành phần mềm, máy tính, thông tin, truyền thông, điện, điện tử, cơ khí, toán học, tin học; CPA từ 3.0 (hoàn cảnh khó khăn: từ 2.8), rèn luyện kì 2024.2 từ 65. Không đang nhận hoặc xin học bổng doanh nghiệp khác.",
           "schools": [
             "Đại học Bách khoa Hà Nội"
@@ -514,7 +514,7 @@
         {
           "source": "ctsv-hcmut",
           "deadline": "2026-11-20",
-          "amount": "15.000.000đ/suất",
+          "amount": "15.000.000 đồng/suất",
           "eligibility": "Sinh viên đại học hệ chính quy từ năm 3, có hoàn cảnh gia đình khó khăn; kết quả học tập đạt từ loại giỏi trở lên.",
           "schools": [
             "Trường Đại học Bách khoa, ĐHQG-HCM"
@@ -576,7 +576,7 @@
         {
           "source": "ctsv-hcmiu",
           "deadline": "2027-03-01",
-          "amount": "Tiến sĩ toàn phần: 1.600 Euro/tháng; nghiên cứu Sau tiến sĩ, thực hành âm nhạc: 1.300 Euro/tháng",
+          "amount": "Tiến sĩ toàn phần: 1.600 EUR/tháng; nghiên cứu Sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
           "level": "graduate"
         },
         {
@@ -611,7 +611,7 @@
         {
           "source": "ctsv-hcmut",
           "deadline": "2026-11-20",
-          "amount": "7 triệu đồng/suất",
+          "amount": "7.000.000 đồng/suất",
           "eligibility": "Sinh viên hệ đại học chính quy có hoàn cảnh gia đình khó khăn (hộ nghèo, cận nghèo, các trường hợp khó khăn khác). Chưa nhận học bổng nào trong năm học 2026 – 2027; sinh viên đã nhận học bổng Dove Fund được xem xét tiếp nếu có cố gắng trong học tập năm học 2025 - 2026.",
           "schools": [
             "Trường Đại học Bách khoa, ĐHQG-HCM"
