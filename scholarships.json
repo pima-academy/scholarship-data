@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:35:21+07:00",
+  "generatedAt": "2026-12-04T22:59:28+07:00",
   "sources": [
     {
       "id": "ctsv-hcmiu",
@@ -13,6 +13,11 @@
       "url": "https://ctsv.hcmus.edu.vn"
     },
     {
+      "id": "ctsv-hcmut",
+      "name": "Phòng Công tác Sinh viên, Trường ĐH Bách khoa, ĐHQG-HCM",
+      "url": "https://hcmut.edu.vn"
+    },
+    {
       "id": "forum-uit",
       "name": "Diễn đàn Trường ĐH Công nghệ Thông tin, ĐHQG-HCM",
       "url": "https://forum.uit.edu.vn"
@@ -20,10 +25,140 @@
   ],
   "scholarships": [
     {
+      "id": "hdbank-2026",
+      "title": "Học bổng HDBank 2026",
+      "provider": "Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh",
+      "listings": [
+        {
+          "source": "ctsv-hcmus",
+          "deadline": "2026-12-15",
+          "amount": "10.000.000 đồng/suất",
+          "eligibility": "Sinh viên có điểm tổng kết năm học 2025-2026 đạt loại giỏi, hoặc có hoàn cảnh khó khăn/hộ nghèo; xếp loại rèn luyện năm học 2025-2026 từ loại Khá trở lên. Chưa nhận học bổng nào trong năm học 2026-2027.",
+          "schools": [
+            "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Chương trình Học bổng do Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh tài trợ năm 2026",
+          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-do-ngan-hang-tmcp-phat-trien-thanh-pho-ho-chi-minh-tai-tro-nam-2026",
+          "source": "ctsv-hcmus",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "bao-giac-ngo-2026",
+      "title": "Học bổng Báo Giác ngộ 2026",
+      "provider": "Báo Giác ngộ",
+      "listings": [
+        {
+          "source": "ctsv-hcmus",
+          "deadline": "2026-12-11",
+          "amount": "5.000.000 đồng/suất",
+          "eligibility": "Sinh viên có thành tích học tập, rèn luyện tốt và có hoàn cảnh khó khăn.",
+          "level": "undergraduate"
+        },
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2026-12-09",
+          "amount": "5.000.000 đồng/suất",
+          "eligibility": "Sinh viên hệ đại học chính quy bằng 1 có hoàn cảnh gia đình khó khăn (hộ nghèo, cận nghèo, các trường hợp khó khăn khác); điểm trung bình học kỳ 2 năm học 2025 – 2026 từ 2.5 trở lên (thang điểm 4).",
+          "schools": [
+            "Trường Đại học Bách khoa, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Chương trình Học bổng Báo Giác ngộ 2026",
+          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-bao-giac-ngo-2026",
+          "source": "ctsv-hcmus",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "kind": "call",
+          "title": "Học bổng Báo Giác Ngộ năm học 2026 – 2027",
+          "url": "https://hcmut.edu.vn/news/item/25543",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "toan-phan-kho-khan-khuyet-tat-2026-2027",
+      "title": "Học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
+      "provider": "Quỹ Phát triển ĐHQG-HCM",
+      "listings": [
+        {
+          "source": "ctsv-hcmus",
+          "deadline": "2026-12-15",
+          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
+          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0 (thang 10) hoặc 2,8 (thang 4); sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0.",
+          "schools": [
+            "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        },
+        {
+          "source": "forum-uit",
+          "deadline": "2026-12-15",
+          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
+          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0; sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0 (thang 10).",
+          "schools": [
+            "Trường Đại học Công nghệ Thông tin, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        },
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2026-12-14",
+          "amount": "Sinh viên năm 1: 50.000.000 đồng/suất; năm 2: 30.000.000 đồng/suất; năm 3: 20.000.000 đồng/suất; năm cuối: 10.000.000 đồng/suất",
+          "eligibility": "Sinh viên chính quy khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Từ năm thứ hai: điểm trung bình tích lũy từ 2.8 (thang điểm 4); năm nhất: điểm trung bình cả năm lớp 12 từ 7.0 (thang điểm 10).",
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Chương trình học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
+          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-toan-phan-cho-hoc-sinh-sinh-vien-co-hoan-canh-dac-biet-kho-khan-khuyet-tat-nam-hoc-2026-2027",
+          "source": "ctsv-hcmus",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "kind": "call",
+          "title": "Học bổng toàn phần cho SV có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
+          "url": "https://forum.uit.edu.vn/t/165288",
+          "source": "forum-uit",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "kind": "call",
+          "title": "Học bổng toàn phần cho sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026 - 2027.",
+          "url": "https://hcmut.edu.vn/news/item/25544",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
+    {
       "id": "nang-buoc-thu-khoa-2026",
       "title": "Học bổng Nâng bước Thủ khoa 2026",
       "provider": "Quỹ Hỗ trợ Tài năng trẻ Việt Nam",
       "listings": [
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2026-12-04",
+          "amount": "10 triệu đồng tiền mặt/suất cùng nhiều hiện vật",
+          "eligibility": "Tân thủ khoa và sinh viên đạt thứ hạng cao đầu vào năm học 2026 – 2027 các trường đại học, học viện trong cả nước, có hoàn cảnh khó khăn.",
+          "level": "undergraduate"
+        },
         {
           "source": "ctsv-hcmiu",
           "deadline": "2026-12-07",
@@ -36,6 +171,13 @@
         }
       ],
       "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Nâng bước Thủ khoa năm 2026.",
+          "url": "https://hcmut.edu.vn/news/item/25401",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-11-17"
+        },
         {
           "kind": "call",
           "title": "THÔNG BÁO TRIỂN KHAI CHƯƠNG TRÌNH HỌC BỔNG “NÂNG BƯỚC THỦ KHOA 2026”",
@@ -93,67 +235,20 @@
       ]
     },
     {
-      "id": "toan-phan-kho-khan-khuyet-tat-2026-2027",
-      "title": "Học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
-      "provider": "Quỹ Phát triển ĐHQG-HCM",
+      "id": "chinh-phu-trung-quoc-2027",
+      "title": "Học bổng Chính phủ Trung Quốc 2027",
+      "provider": "Chính phủ Trung Quốc",
       "listings": [
         {
-          "source": "ctsv-hcmus",
-          "deadline": "2026-12-15",
-          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
-          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0 (thang 10) hoặc 2,8 (thang 4); sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0.",
-          "schools": [
-            "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
-          ],
-          "level": "undergraduate"
-        },
-        {
-          "source": "forum-uit",
-          "deadline": "2026-12-15",
-          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
-          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0; sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0 (thang 10).",
-          "schools": [
-            "Trường Đại học Công nghệ Thông tin, ĐHQG-HCM"
-          ],
-          "level": "undergraduate"
+          "source": "ctsv-hcmut"
         }
       ],
       "announcements": [
         {
           "kind": "call",
-          "title": "Chương trình học bổng toàn phần cho học sinh, sinh viên có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
-          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-toan-phan-cho-hoc-sinh-sinh-vien-co-hoan-canh-dac-biet-kho-khan-khuyet-tat-nam-hoc-2026-2027",
-          "source": "ctsv-hcmus",
-          "publishedAt": "2026-12-01"
-        },
-        {
-          "kind": "call",
-          "title": "Học bổng toàn phần cho SV có hoàn cảnh đặc biệt khó khăn, khuyết tật năm học 2026-2027",
-          "url": "https://forum.uit.edu.vn/t/165288",
-          "source": "forum-uit",
-          "publishedAt": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "bao-giac-ngo-2026",
-      "title": "Học bổng Báo Giác ngộ 2026",
-      "provider": "Báo Giác ngộ",
-      "listings": [
-        {
-          "source": "ctsv-hcmus",
-          "deadline": "2026-12-11",
-          "amount": "5.000.000 đồng/suất",
-          "eligibility": "Sinh viên có thành tích học tập, rèn luyện tốt và có hoàn cảnh khó khăn.",
-          "level": "undergraduate"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Chương trình Học bổng Báo Giác ngộ 2026",
-          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-bao-giac-ngo-2026",
-          "source": "ctsv-hcmus",
+          "title": "Tuyển sinh đi học tại Trung Quốc năm 2027",
+          "url": "https://hcmut.edu.vn/news/item/25524",
+          "source": "ctsv-hcmut",
           "publishedAt": "2026-11-30"
         }
       ]
@@ -333,6 +428,32 @@
       ]
     },
     {
+      "id": "swing-for-dreams-2026",
+      "title": "Học bổng Swing for Dreams 2026",
+      "provider": "Công ty Cổ phần Đầu tư Nam Long",
+      "listings": [
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2026-11-20",
+          "amount": "15.000.000đ/suất",
+          "eligibility": "Sinh viên đại học hệ chính quy từ năm 3, có hoàn cảnh gia đình khó khăn; kết quả học tập đạt từ loại giỏi trở lên.",
+          "schools": [
+            "Trường Đại học Bách khoa, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Swing for Dreams năm 2026",
+          "url": "https://hcmut.edu.vn/news/item/25362",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-11-10"
+        }
+      ]
+    },
+    {
       "id": "chap-canh-uoc-mo-ktx-dhqg-hcm-2026-2027",
       "title": "Học bổng Chắp cánh ước mơ của Ký túc xá ĐHQG-HCM năm học 2026-2027",
       "provider": "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
@@ -378,6 +499,12 @@
           "deadline": "2027-03-01",
           "amount": "Tiến sĩ toàn phần: 1.600 Euro/tháng; nghiên cứu Sau tiến sĩ, thực hành âm nhạc: 1.300 Euro/tháng",
           "level": "graduate"
+        },
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2027-03-01",
+          "amount": "Tiến sĩ trọn khóa: 1.600 EUR/tháng (gồm phụ cấp di chuyển); nghiên cứu sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
+          "level": "graduate"
         }
       ],
       "announcements": [
@@ -387,6 +514,39 @@
           "url": "https://iuoss.com/aseauninet-26-27/",
           "source": "ctsv-hcmiu",
           "publishedAt": "2026-08-11"
+        },
+        {
+          "kind": "call",
+          "title": "Giải thưởng Bernd Rode 2026",
+          "url": "https://hcmut.edu.vn/news/item/25193",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-10-17"
+        }
+      ]
+    },
+    {
+      "id": "sacramento-dove-fund-lan-1-2026-2027",
+      "title": "Học bổng Thân hữu Sacramento – Dove Fund lần 1 năm học 2026 – 2027",
+      "provider": "Dove Fund",
+      "listings": [
+        {
+          "source": "ctsv-hcmut",
+          "deadline": "2026-11-20",
+          "amount": "7 triệu đồng/suất",
+          "eligibility": "Sinh viên hệ đại học chính quy có hoàn cảnh gia đình khó khăn (hộ nghèo, cận nghèo, các trường hợp khó khăn khác). Chưa nhận học bổng nào trong năm học 2026 – 2027; sinh viên đã nhận học bổng Dove Fund được xem xét tiếp nếu có cố gắng trong học tập năm học 2025 - 2026.",
+          "schools": [
+            "Trường Đại học Bách khoa, ĐHQG-HCM"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Thân hữu Sacramento – Dove Fund lần 1 năm học 2026 – 2027.",
+          "url": "https://hcmut.edu.vn/news/item/25081",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-10-11"
         }
       ]
     }
