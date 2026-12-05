@@ -1,7 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T23:44:42+07:00",
+  "generatedAt": "2026-12-05T16:21:20+07:00",
   "sources": [
+    {
+      "id": "ctsv-dut",
+      "name": "Phòng Công tác Sinh viên, Trường ĐH Bách khoa, ĐH Đà Nẵng",
+      "url": "https://dut.udn.vn"
+    },
     {
       "id": "ctsv-hcmiu",
       "name": "Phòng Công tác Sinh viên, Trường ĐH Quốc tế, ĐHQG-HCM",
@@ -26,9 +31,46 @@
       "id": "forum-uit",
       "name": "Diễn đàn Trường ĐH Công nghệ Thông tin, ĐHQG-HCM",
       "url": "https://forum.uit.edu.vn"
+    },
+    {
+      "id": "uet",
+      "name": "Trường ĐH Công nghệ, ĐHQGHN",
+      "url": "https://uet.vnu.edu.vn"
     }
   ],
   "scholarships": [
+    {
+      "id": "chinh-phu-trung-quoc-2027",
+      "title": "Học bổng Chính phủ Trung Quốc 2027",
+      "provider": "Chính phủ Trung Quốc",
+      "listings": [
+        {
+          "source": "ctsv-hcmut"
+        },
+        {
+          "source": "uet",
+          "deadline": "2027-01-31",
+          "amount": "Phía Trung Quốc: học bổng toàn phần gồm miễn học phí, bố trí chỗ ở hoặc trợ cấp chỗ ở, sinh hoạt phí hằng tháng, bảo hiểm y tế toàn diện; Chính phủ Việt Nam: vé máy bay một lượt đi và một lượt về, lệ phí làm hộ chiếu, thị thực, phí đi đường, cấp bù sinh hoạt phí",
+          "eligibility": "Công dân Việt Nam dự tuyển trình độ đại học, thạc sĩ, tiến sĩ tại Trung Quốc; ứng viên trình độ đại học phải tham dự Kỳ thi đánh giá trình độ đầu vào đại học cho du học sinh quốc tế (CSCA) và có chứng nhận điểm CSCA còn giá trị."
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Tuyển sinh đi học tại Trung Quốc năm 2027",
+          "url": "https://hcmut.edu.vn/news/item/25524",
+          "source": "ctsv-hcmut",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "kind": "call",
+          "title": "Chương trình học bổng theo diện hiệp định giữa Việt Nam và Trung Quốc năm 2027",
+          "url": "https://uet.vnu.edu.vn/chuong-trinh-hoc-bong-theo-dien-hiep-dinh-giua-viet-nam-va-trung-quoc-nam-2027/",
+          "source": "uet",
+          "publishedAt": "2026-12-04"
+        }
+      ]
+    },
     {
       "id": "hdbank-2026",
       "title": "Học bổng HDBank 2026",
@@ -158,6 +200,16 @@
       "provider": "Quỹ Hỗ trợ Tài năng trẻ Việt Nam",
       "listings": [
         {
+          "source": "ctsv-dut",
+          "deadline": "2026-11-25",
+          "amount": "10.000.000 đồng/suất",
+          "eligibility": "Sinh viên năm thứ nhất có kết quả tuyển sinh đầu vào thuộc nhóm cao của Nhà trường trong kỳ tuyển sinh đại học năm 2026, có hoàn cảnh gia đình khó khăn.",
+          "schools": [
+            "Trường Đại học Bách khoa, Đại học Đà Nẵng"
+          ],
+          "level": "undergraduate"
+        },
+        {
           "source": "ctsv-hcmut",
           "deadline": "2026-12-04",
           "amount": "10.000.000 đồng/suất cùng nhiều hiện vật",
@@ -178,6 +230,13 @@
       "announcements": [
         {
           "kind": "call",
+          "title": "THÔNG BÁO TIẾP NHẬN HỒ SƠ ĐĂNG KÝ XÉT HỌC BỔNG NÂNG BƯỚC THỦ KHOA NĂM 2026",
+          "url": "https://dut.udn.vn/Phong/CTSV/Thongbao/id/12414",
+          "source": "ctsv-dut",
+          "publishedAt": "2026-11-17"
+        },
+        {
+          "kind": "call",
           "title": "Học bổng Nâng bước Thủ khoa năm 2026.",
           "url": "https://hcmut.edu.vn/news/item/25401",
           "source": "ctsv-hcmut",
@@ -188,6 +247,32 @@
           "title": "THÔNG BÁO TRIỂN KHAI CHƯƠNG TRÌNH HỌC BỔNG “NÂNG BƯỚC THỦ KHOA 2026”",
           "url": "https://iuoss.com/thong-bao-trien-khai-chuong-trinh-hoc-bong-nang-buoc-thu-khoa-2026/",
           "source": "ctsv-hcmiu",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "yamada-2026-2027",
+      "title": "Học bổng Yamada, Nhật Bản năm học 2026-2027",
+      "provider": "Quỹ học bổng Yamada, Nhật Bản",
+      "listings": [
+        {
+          "source": "uet",
+          "deadline": "2026-12-07",
+          "amount": "200 USD/sinh viên",
+          "eligibility": "Sinh viên đại học có kết quả học tập đạt loại khá trở lên, kết quả rèn luyện đạt loại tốt trở lên trong năm học 2025-2026; chưa được nhận học bổng ngoài ngân sách nào trong năm học 2026-2027.",
+          "schools": [
+            "Trường Đại học Công nghệ, ĐHQGHN"
+          ],
+          "level": "undergraduate"
+        }
+      ],
+      "announcements": [
+        {
+          "kind": "call",
+          "title": "Học bổng Yamada, Nhật Bản năm học 2026-2027",
+          "url": "https://uet.vnu.edu.vn/hoc-bong-yamada-nhat-ban-nam-hoc-2026-2027/",
+          "source": "uet",
           "publishedAt": "2026-12-02"
         }
       ]
@@ -261,25 +346,6 @@
           "url": "https://forum.uit.edu.vn/t/165104",
           "source": "forum-uit",
           "publishedAt": "2026-11-18"
-        }
-      ]
-    },
-    {
-      "id": "chinh-phu-trung-quoc-2027",
-      "title": "Học bổng Chính phủ Trung Quốc 2027",
-      "provider": "Chính phủ Trung Quốc",
-      "listings": [
-        {
-          "source": "ctsv-hcmut"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Tuyển sinh đi học tại Trung Quốc năm 2027",
-          "url": "https://hcmut.edu.vn/news/item/25524",
-          "source": "ctsv-hcmut",
-          "publishedAt": "2026-11-30"
         }
       ]
     },
@@ -507,68 +573,6 @@
       ]
     },
     {
-      "id": "swing-for-dreams-2026",
-      "title": "Học bổng Swing for Dreams 2026",
-      "provider": "Công ty Cổ phần Đầu tư Nam Long",
-      "listings": [
-        {
-          "source": "ctsv-hcmut",
-          "deadline": "2026-11-20",
-          "amount": "15.000.000 đồng/suất",
-          "eligibility": "Sinh viên đại học hệ chính quy từ năm 3, có hoàn cảnh gia đình khó khăn; kết quả học tập đạt từ loại giỏi trở lên.",
-          "schools": [
-            "Trường Đại học Bách khoa, ĐHQG-HCM"
-          ],
-          "level": "undergraduate"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Học bổng Swing for Dreams năm 2026",
-          "url": "https://hcmut.edu.vn/news/item/25362",
-          "source": "ctsv-hcmut",
-          "publishedAt": "2026-11-10"
-        }
-      ]
-    },
-    {
-      "id": "chap-canh-uoc-mo-ktx-dhqg-hcm-2026-2027",
-      "title": "Học bổng Chắp cánh ước mơ của Ký túc xá ĐHQG-HCM năm học 2026-2027",
-      "provider": "Trung tâm Quản lý Ký túc xá và Khu đô thị ĐHQG-HCM",
-      "listings": [
-        {
-          "source": "ctsv-hcmus",
-          "deadline": "2026-11-20",
-          "amount": "2.500.000 đồng/suất",
-          "eligibility": "Sinh viên nội trú Ký túc xá ĐHQG-HCM năm học 2026-2027, hoàn cảnh khó khăn, rèn luyện từ loại Tốt, không vi phạm nội quy. Tân sinh viên: từ 21 điểm thi THPT, 24 điểm học bạ (cao đẳng: hoặc Khá 3 năm THPT) hoặc 750 điểm đánh giá năng lực; từ năm hai: điểm trung bình năm học 2025-2026 từ 7.5.",
-          "level": "undergraduate"
-        },
-        {
-          "source": "forum-uit",
-          "amount": "2.500.000 đồng/suất",
-          "eligibility": "Sinh viên nội trú Ký túc xá ĐHQG-HCM năm học 2026-2027, hoàn cảnh khó khăn, rèn luyện từ loại Tốt, không vi phạm nội quy. Tân sinh viên: từ 21 điểm thi THPT, 24 điểm học bạ (cao đẳng: hoặc Khá 3 năm THPT) hoặc 750 điểm đánh giá năng lực; từ năm hai: điểm trung bình năm học 2025-2026 từ 7.5.",
-          "level": "undergraduate"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Thông báo tiếp nhận hồ sơ xét Học bổng “Chắp cánh ước mơ” năm học 2026 - 2027",
-          "url": "https://ctsv.hcmus.edu.vn/news/thong-bao-tiep-nhan-ho-so-xet-hoc-bong-chap-canh-uoc-mo-nam-hoc-2026-2027",
-          "source": "ctsv-hcmus",
-          "publishedAt": "2026-11-09"
-        },
-        {
-          "kind": "call",
-          "title": "KTX ĐHQG_Học bổng “Chắp cánh ước mơ” năm học 2026 - 2027",
-          "url": "https://forum.uit.edu.vn/t/165015",
-          "source": "forum-uit",
-          "publishedAt": "2026-11-09"
-        }
-      ]
-    },
-    {
       "id": "ernst-mach-asea-uninet-2027-2028",
       "title": "Học bổng Ernst Mach Grant – ASEA-UNINET đợt 2027/2028",
       "provider": "Mạng lưới ASEA-UNINET",
@@ -600,32 +604,6 @@
           "url": "https://hcmut.edu.vn/news/item/25193",
           "source": "ctsv-hcmut",
           "publishedAt": "2026-10-17"
-        }
-      ]
-    },
-    {
-      "id": "sacramento-dove-fund-lan-1-2026-2027",
-      "title": "Học bổng Thân hữu Sacramento – Dove Fund lần 1 năm học 2026 – 2027",
-      "provider": "Dove Fund",
-      "listings": [
-        {
-          "source": "ctsv-hcmut",
-          "deadline": "2026-11-20",
-          "amount": "7.000.000 đồng/suất",
-          "eligibility": "Sinh viên hệ đại học chính quy có hoàn cảnh gia đình khó khăn (hộ nghèo, cận nghèo, các trường hợp khó khăn khác). Chưa nhận học bổng nào trong năm học 2026 – 2027; sinh viên đã nhận học bổng Dove Fund được xem xét tiếp nếu có cố gắng trong học tập năm học 2025 - 2026.",
-          "schools": [
-            "Trường Đại học Bách khoa, ĐHQG-HCM"
-          ],
-          "level": "undergraduate"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Học bổng Thân hữu Sacramento – Dove Fund lần 1 năm học 2026 – 2027.",
-          "url": "https://hcmut.edu.vn/news/item/25081",
-          "source": "ctsv-hcmut",
-          "publishedAt": "2026-10-11"
         }
       ]
     }
