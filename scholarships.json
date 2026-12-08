@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T09:43:31+07:00",
+  "generatedAt": "2026-12-08T14:16:39+07:00",
   "sources": [
     {
       "id": "ctsv-dut",
@@ -50,8 +50,8 @@
         {
           "source": "uet",
           "deadline": "2027-01-31",
-          "amount": "Phía Trung Quốc: học bổng toàn phần gồm miễn học phí, bố trí chỗ ở hoặc trợ cấp chỗ ở, sinh hoạt phí hằng tháng, bảo hiểm y tế toàn diện; Chính phủ Việt Nam: vé máy bay một lượt đi và một lượt về, lệ phí làm hộ chiếu, thị thực, phí đi đường, cấp bù sinh hoạt phí",
-          "eligibility": "Công dân Việt Nam dự tuyển trình độ đại học, thạc sĩ, tiến sĩ tại Trung Quốc; ứng viên trình độ đại học phải tham dự Kỳ thi đánh giá trình độ đầu vào đại học cho du học sinh quốc tế (CSCA) và có chứng nhận điểm CSCA còn giá trị."
+          "amount": "Học bổng toàn phần: miễn học phí, chỗ ở hoặc trợ cấp chỗ ở, sinh hoạt phí hằng tháng, bảo hiểm y tế toàn diện; vé máy bay một lượt đi và một lượt về, lệ phí hộ chiếu, thị thực, phí đi đường, cấp bù sinh hoạt phí",
+          "eligibility": "Công dân Việt Nam dự tuyển trình độ đại học, thạc sĩ, tiến sĩ tại Trung Quốc; ứng viên trình độ đại học phải tham dự kỳ thi CSCA và có chứng nhận điểm CSCA còn giá trị."
         }
       ],
       "announcements": [
@@ -80,7 +80,7 @@
           "source": "ctsv-hcmus",
           "deadline": "2026-12-15",
           "amount": "10.000.000 đồng/suất",
-          "eligibility": "Sinh viên có điểm tổng kết năm học 2025-2026 đạt loại giỏi, hoặc có hoàn cảnh khó khăn/hộ nghèo; xếp loại rèn luyện năm học 2025-2026 từ loại Khá trở lên. Chưa nhận học bổng nào trong năm học 2026-2027.",
+          "eligibility": "Sinh viên có điểm tổng kết năm học 2025-2026 loại giỏi, hoặc có hoàn cảnh khó khăn/hộ nghèo; xếp loại rèn luyện năm học 2025-2026 từ Khá trở lên; chưa nhận học bổng nào trong năm học 2026-2027.",
           "schools": [
             "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
           ],
@@ -113,7 +113,7 @@
           "source": "ctsv-hcmut",
           "deadline": "2026-12-09",
           "amount": "5.000.000 đồng/suất",
-          "eligibility": "Sinh viên hệ đại học chính quy bằng 1 có hoàn cảnh gia đình khó khăn (hộ nghèo, cận nghèo, các trường hợp khó khăn khác); điểm trung bình học kỳ 2 năm học 2025 – 2026 từ 2.5 trở lên (thang điểm 4).",
+          "eligibility": "Sinh viên hệ đại học chính quy bằng 1 có hoàn cảnh gia đình khó khăn thuộc hộ nghèo, cận nghèo hoặc các trường hợp khó khăn khác; điểm trung bình học kỳ 2 năm học 2025 – 2026 từ 2.5 trở lên (thang điểm 4).",
           "schools": [
             "Trường Đại học Bách khoa, ĐHQG-HCM"
           ],
@@ -146,7 +146,7 @@
           "source": "ctsv-hcmus",
           "deadline": "2026-12-15",
           "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
-          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0 (thang 10) hoặc 2,8 (thang 4); sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0.",
+          "eligibility": "Sinh viên khuyết tật, mồ côi cha hoặc mẹ hoặc cả hai, hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Từ năm thứ hai: điểm trung bình tích lũy từ 7,0 (thang 10) hoặc 2,8 (thang 4); năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0.",
           "schools": [
             "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
           ],
@@ -155,8 +155,8 @@
         {
           "source": "forum-uit",
           "deadline": "2026-12-15",
-          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng",
-          "eligibility": "Sinh viên khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Điểm trung bình tích lũy từ 7,0; sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0 (thang 10).",
+          "amount": "Sinh viên năm thứ nhất: 50.000.000 đồng; năm thứ hai: 30.000.000 đồng; năm thứ ba: 20.000.000 đồng; năm cuối: 10.000.000 đồng; học sinh: 20.000.000 đồng",
+          "eligibility": "Sinh viên, học sinh khuyết tật, mồ côi cha hoặc mẹ hoặc cả hai, hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Sinh viên từ năm thứ hai và học sinh: điểm trung bình tích lũy từ 7,0; sinh viên năm thứ nhất: điểm trung bình cả năm lớp 12 từ 7,0.",
           "schools": [
             "Trường Đại học Công nghệ Thông tin, ĐHQG-HCM"
           ],
@@ -166,7 +166,7 @@
           "source": "ctsv-hcmut",
           "deadline": "2026-12-14",
           "amount": "Sinh viên năm 1: 50.000.000 đồng/suất; năm 2: 30.000.000 đồng/suất; năm 3: 20.000.000 đồng/suất; năm cuối: 10.000.000 đồng/suất",
-          "eligibility": "Sinh viên chính quy khuyết tật, mồ côi (cha hoặc mẹ, hoặc cả hai) hoặc đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Từ năm thứ hai: điểm trung bình tích lũy từ 2.8 (thang điểm 4); năm nhất: điểm trung bình cả năm lớp 12 từ 7.0 (thang điểm 10).",
+          "eligibility": "Sinh viên hệ chính quy tập trung khuyết tật, mồ côi cha hoặc mẹ hoặc cả hai, hoặc có hoàn cảnh đặc biệt khó khăn về kinh tế, thuộc hộ nghèo, cận nghèo. Từ năm thứ hai: điểm trung bình tích lũy từ 2.8 (thang 4); năm nhất: điểm trung bình cả năm lớp 12 từ 7.0 (thang 10).",
           "level": "undergraduate"
         }
       ],
@@ -197,7 +197,7 @@
     {
       "id": "nang-buoc-thu-khoa-2026",
       "title": "Học bổng Nâng bước Thủ khoa 2026",
-      "provider": "Quỹ Hỗ trợ Tài năng trẻ Việt Nam",
+      "provider": "Báo Tiền Phong",
       "listings": [
         {
           "source": "ctsv-dut",
@@ -212,7 +212,7 @@
         {
           "source": "ctsv-hcmut",
           "deadline": "2026-12-04",
-          "amount": "10.000.000 đồng/suất cùng nhiều hiện vật",
+          "amount": "10.000.000 đồng/suất cùng nhiều hiện vật giá trị",
           "eligibility": "Tân thủ khoa và sinh viên đạt thứ hạng cao đầu vào năm học 2026 – 2027 các trường đại học, học viện trong cả nước, có hoàn cảnh khó khăn.",
           "level": "undergraduate"
         },
@@ -220,7 +220,7 @@
           "source": "ctsv-hcmiu",
           "deadline": "2026-12-07",
           "amount": "10.000.000 đồng/suất cùng nhiều hiện vật",
-          "eligibility": "Tân sinh viên Khóa 2026 là tân thủ khoa hoặc có thứ hạng đầu vào cao trong năm học 2026–2027, có hoàn cảnh gia đình khó khăn.",
+          "eligibility": "Tân sinh viên Khóa 2026 là tân thủ khoa hoặc sinh viên có thứ hạng đầu vào cao trong năm học 2026–2027, có hoàn cảnh gia đình khó khăn.",
           "schools": [
             "Trường Đại học Quốc tế, ĐHQG-HCM"
           ],
@@ -254,13 +254,13 @@
     {
       "id": "yamada-2026-2027",
       "title": "Học bổng Yamada, Nhật Bản năm học 2026-2027",
-      "provider": "Quỹ học bổng Yamada, Nhật Bản",
+      "provider": "Quỹ học bổng Yamada",
       "listings": [
         {
           "source": "uet",
           "deadline": "2026-12-07",
           "amount": "200 USD/sinh viên",
-          "eligibility": "Sinh viên đại học có kết quả học tập đạt loại khá trở lên, kết quả rèn luyện đạt loại tốt trở lên trong năm học 2025-2026; chưa được nhận học bổng ngoài ngân sách nào trong năm học 2026-2027.",
+          "eligibility": "Sinh viên đại học có kết quả học tập loại khá trở lên, kết quả rèn luyện loại tốt trở lên trong năm học 2025-2026; chưa được nhận học bổng ngoài ngân sách nào trong năm học 2026-2027.",
           "schools": [
             "Trường Đại học Công nghệ, ĐHQGHN"
           ],
@@ -284,8 +284,8 @@
         {
           "source": "ctsv-hust",
           "deadline": "2027-01-15",
-          "amount": "5.000.000 đồng/đồ án, khóa luận tốt nghiệp",
-          "eligibility": "Sinh viên hoặc nhóm sinh viên làm đồ án/khóa luận tốt nghiệp học kỳ 2026.1 với đề tài ứng dụng tại cơ quan/doanh nghiệp ở quê hương; CPA từ 2.5. Không xét sinh viên bị kỷ luật từ mức khiển trách, sinh viên chương trình do trường nước ngoài cấp văn bằng duy nhất.",
+          "amount": "5.000.000 đồng/ĐATN",
+          "eligibility": "Sinh viên hoặc nhóm sinh viên làm đồ án/khóa luận tốt nghiệp học kỳ 2026.1, đề tài ứng dụng tại cơ quan/doanh nghiệp ở quê hương của một thành viên; CPA từ 2.5. Không xét sinh viên bị kỷ luật từ khiển trách, chương trình do trường nước ngoài cấp bằng, đề tài áp dụng tại đơn vị thuộc ĐHBK Hà Nội.",
           "schools": [
             "Đại học Bách khoa Hà Nội"
           ],
@@ -304,20 +304,20 @@
     },
     {
       "id": "pacific-links-foundation-nu-sinh-vien-stem-2026-2027",
-      "title": "Học bổng Pacific Links Foundation dành cho nữ sinh viên khối ngành STEM năm học 2026–2027",
+      "title": "Học bổng GEMS-University năm học 2026-2027",
       "provider": "Pacific Links Foundation",
       "listings": [
         {
           "source": "forum-uit",
           "deadline": "2026-12-05",
-          "amount": "Tối đa 20.000.000 đồng/năm học; máy tính xách tay (nếu đáp ứng yêu cầu của chương trình)",
-          "eligibility": "Nữ sinh viên ngành STEM đang học tại UIT, hoặc đến từ khu vực ĐBSCL và Nam bộ đang học tại các trường thuộc hệ thống ĐHQG-HCM, Trường ĐH Y Dược TpHCM, có hoàn cảnh kinh tế khó khăn.",
+          "amount": "Tối đa 20.000.000 đồng/năm học",
+          "eligibility": "Nữ sinh viên ngành STEM đang học tại UIT hoặc nữ sinh viên đến từ khu vực ĐBSCL và Nam bộ đang học tại các trường thuộc hệ thống ĐHQG-HCM, Trường ĐH Y Dược TpHCM, có hoàn cảnh kinh tế khó khăn.",
           "level": "undergraduate"
         },
         {
           "source": "ctsv-hcmiu",
           "deadline": "2026-12-05",
-          "amount": "Tối đa 20.000.000 đồng/năm học; máy tính xách tay (nếu đáp ứng yêu cầu của chương trình)",
+          "amount": "Tối đa 20.000.000 đồng/năm học",
           "eligibility": "Nữ sinh viên khối ngành STEM đến từ khu vực Đồng bằng sông Cửu Long và Nam Bộ, có hoàn cảnh kinh tế khó khăn.",
           "schools": [
             "Trường Đại học Quốc tế, ĐHQG-HCM"
@@ -352,13 +352,16 @@
     {
       "id": "ptsc-ki-2026-1",
       "title": "Học bổng PTSC kì 2026.1",
-      "provider": "Tổng công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam",
+      "provider": "Tổng công ty Cổ phần Dịch vụ Kỹ thuật Dầu khí Việt Nam PTSC",
       "listings": [
         {
           "source": "ctsv-hust",
           "deadline": "2026-12-03",
           "amount": "15.000.000 đồng/suất",
-          "eligibility": "Sinh viên năm thứ 3 hoặc thứ 4 các ngành phù hợp với PTSC; học lực từ trung bình khá, tiếng Anh từ khá (B1 hoặc tương đương); sẵn sàng thực tập tại PTSC (Vũng Tàu, Thanh Hóa) và đi làm xa sau khi tốt nghiệp.",
+          "eligibility": "Sinh viên năm thứ 3 hoặc năm thứ 4 thuộc các ngành đào tạo phù hợp với PTSC, học lực Trung bình khá trở lên, tiếng Anh từ Khá trở lên (B1 hoặc tương đương), sẵn sàng tham gia học kỳ thực tập tại PTSC.",
+          "schools": [
+            "Đại học Bách khoa Hà Nội"
+          ],
           "level": "undergraduate"
         }
       ],
@@ -375,12 +378,13 @@
     {
       "id": "cnep-2026-2027",
       "title": "Học bổng Christina Noble Education Programme năm học 2026-2027",
+      "provider": "Christina Noble Children’s Foundation",
       "listings": [
         {
           "source": "ctsv-hcmus",
           "deadline": "2026-12-11",
           "amount": "18.200.000 đồng/suất",
-          "eligibility": "Sinh viên năm cuối hệ đại học chính quy khóa 2023 có hoàn cảnh kinh tế khó khăn, đạt từ 7.0 trở lên trong năm học 2025-2026. Không thuộc đối tượng được miễn học phí; không nhận học bổng, trợ cấp khác có tổng giá trị từ 70% tổng học phí của năm học gần nhất.",
+          "eligibility": "Sinh viên năm cuối hệ đại học chính quy khóa 2023 có hoàn cảnh kinh tế khó khăn, thành tích học tập từ 7.0 trở lên trong năm học 2025 – 2026; không thuộc đối tượng được miễn học phí theo chính sách của Nhà nước, không nhận hỗ trợ tài chính khác cho học tập từ 70% tổng học phí năm học gần nhất.",
           "schools": [
             "Trường Đại học Khoa học Tự nhiên, ĐHQG-HCM"
           ],
@@ -398,89 +402,15 @@
       ]
     },
     {
-      "id": "amcham-2026",
-      "title": "Học bổng AmCham 2026",
-      "provider": "AmCham",
-      "listings": [
-        {
-          "source": "forum-uit",
-          "deadline": "2026-11-23",
-          "amount": "15.000.000 đồng/suất",
-          "eligibility": "Sinh viên 2 năm cuối, hệ đại học chính quy văn bằng 1, niên khóa 2026 – 2027; điểm trung bình tích lũy từ 7.0/10 hoặc 3.0/4.0 trở lên; định hướng nghề nghiệp rõ ràng, giao tiếp tốt bằng tiếng Anh; sinh viên các trường thuộc danh sách của chương trình.",
-          "level": "undergraduate"
-        },
-        {
-          "source": "ctsv-hcmus",
-          "deadline": "2026-11-23",
-          "amount": "15.000.000 đồng",
-          "eligibility": "Sinh viên đang học năm cuối và cận cuối, có điểm trung bình tích lũy từ 7.0/10 hoặc 3.0/4.0 trở lên, định hướng nghề nghiệp rõ ràng và khả năng giao tiếp tiếng Anh tốt.",
-          "level": "undergraduate"
-        },
-        {
-          "source": "ctsv-hcmiu",
-          "deadline": "2026-11-23",
-          "amount": "15.000.000 đồng/suất",
-          "eligibility": "Sinh viên 2 năm cuối, hệ đại học chính quy văn bằng 1, niên khóa 2026 – 2027; điểm trung bình tích lũy từ 7.0 (thang điểm 10) hoặc 3.0 (thang điểm 4.0) trở lên; định hướng nghề nghiệp rõ ràng, giao tiếp tốt bằng tiếng Anh.",
-          "schools": [
-            "Đại học Quốc tế Miền đông",
-            "Đại học Ngoại thương Cơ Sở II",
-            "Đại học FPT TP.HCM",
-            "Đại học Ngân hàng TP.HCM",
-            "Đại học Kinh tế Tài chính TP.HCM",
-            "Đại học Luật TP.HCM",
-            "Đại học Công nghệ TP.HCM (HUTECH)",
-            "Đại học Công nghệ Kỹ thuật TP.HCM",
-            "Đại học Hoa Sen",
-            "Đại học Công nghiệp TP.HCM",
-            "Đại học Tôn Đức Thắng",
-            "Đại học UEH",
-            "Đại học Tài chính – Marketing",
-            "Đại học Việt Đức",
-            "Đại học Quốc tế",
-            "Đại học Khoa học Sức khoẻ",
-            "Đại học Kinh tế – Luật",
-            "Đại học Công nghệ Thông tin",
-            "Đại học Khoa học Tự nhiên",
-            "Đại học Khoa học Xã hội và Nhân văn",
-            "Đại học Bách khoa"
-          ],
-          "level": "undergraduate"
-        }
-      ],
-      "announcements": [
-        {
-          "kind": "call",
-          "title": "Chương trình Học bổng AmCham năm 2026",
-          "url": "https://forum.uit.edu.vn/t/165047",
-          "source": "forum-uit",
-          "publishedAt": "2026-11-12"
-        },
-        {
-          "kind": "call",
-          "title": "CHƯƠNG TRÌNH HỌC BỔNG AMCHAM NĂM 2026",
-          "url": "https://ctsv.hcmus.edu.vn/news/chuong-trinh-hoc-bong-amcham-nam-2026",
-          "source": "ctsv-hcmus",
-          "publishedAt": "2026-11-13"
-        },
-        {
-          "kind": "call",
-          "title": "THÔNG BÁO ĐĂNG KÝ HỌC BỔNG AMCHAM (ACS 26)",
-          "url": "https://iuoss.com/thong-bao-dang-ky-hoc-bong-amcham-acs-26/",
-          "source": "ctsv-hcmiu",
-          "publishedAt": "2026-11-18"
-        }
-      ]
-    },
-    {
       "id": "marvell-vietnam-excellence-2027",
-      "title": "Học bổng Marvell Vietnam Excellence Scholarship 2027",
+      "title": "Học bổng Marvell Vietnam Excellence 2027",
       "provider": "Marvell Technology",
       "listings": [
         {
           "source": "forum-uit",
           "deadline": "2027-02-14",
           "amount": "2.000 USD/suất hoặc 500 USD/suất",
-          "eligibility": "Sinh viên Việt Nam ngành kỹ thuật có thành tích xuất sắc, quan tâm đến lĩnh vực bán dẫn.",
+          "eligibility": "Sinh viên Việt Nam ngành kỹ thuật có thành tích xuất sắc.",
           "level": "undergraduate"
         }
       ],
@@ -503,7 +433,7 @@
           "source": "ctsv-hcmiu",
           "deadline": "2026-12-15",
           "amount": "5.000.000 đồng/suất",
-          "eligibility": "Tân sinh viên Khóa 2026 hệ đại học chính quy tập trung, thuộc hộ nghèo hoặc hộ cận nghèo có giấy chứng nhận cấp năm 2025 hoặc 2026; đã hoàn tất học phí, bảo hiểm y tế; không vi phạm nội quy; chưa nhận học bổng từ bất kỳ tổ chức nào trong năm học 2026–2027.",
+          "eligibility": "Tân sinh viên Khóa 2026 hệ đại học chính quy tập trung, có hoàn cảnh khó khăn thuộc hộ nghèo hoặc hộ cận nghèo có giấy chứng nhận cấp năm 2025 hoặc 2026; đã hoàn tất học phí và bảo hiểm y tế; chưa nhận học bổng từ bất kỳ tổ chức nào trong năm học 2026–2027.",
           "schools": [
             "Trường Đại học Quốc tế, ĐHQG-HCM"
           ],
@@ -555,7 +485,7 @@
           "source": "ctsv-hust",
           "deadline": "2026-11-26",
           "amount": "10.000.000 đồng/sinh viên",
-          "eligibility": "Sinh viên năm thứ 2 hoặc thứ 3 ngành phần mềm, máy tính, thông tin, truyền thông, điện, điện tử, cơ khí, toán học, tin học; CPA từ 3.0 (hoàn cảnh khó khăn: từ 2.8), rèn luyện kì 2024.2 từ 65. Không đang nhận hoặc xin học bổng doanh nghiệp khác.",
+          "eligibility": "Sinh viên năm thứ 2 hoặc thứ 3 chương trình cử nhân các ngành phần mềm, máy tính, thông tin, truyền thông, điện, điện tử, cơ khí, toán học và tin học; CPA từ 3.0 (hoàn cảnh khó khăn: từ 2.8), ĐRL kì 2024.2 từ 65; không đang nhận hoặc xin nhận học bổng doanh nghiệp khác.",
           "schools": [
             "Đại học Bách khoa Hà Nội"
           ],
@@ -580,13 +510,13 @@
         {
           "source": "ctsv-hcmiu",
           "deadline": "2027-03-01",
-          "amount": "Tiến sĩ toàn phần: 1.600 EUR/tháng; nghiên cứu Sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
+          "amount": "Tiến sĩ toàn phần: 1.600 EUR/tháng; nghiên cứu sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
           "level": "graduate"
         },
         {
           "source": "ctsv-hcmut",
           "deadline": "2027-03-01",
-          "amount": "Tiến sĩ trọn khóa: 1.600 EUR/tháng (gồm phụ cấp di chuyển); nghiên cứu sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
+          "amount": "Tiến sĩ trọn khóa: 1.600 EUR/tháng (tính cả phụ cấp di chuyển); nghiên cứu sau tiến sĩ, thực hành âm nhạc: 1.300 EUR/tháng",
           "level": "graduate"
         }
       ],
